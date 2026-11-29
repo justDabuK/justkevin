@@ -7,11 +7,7 @@ import { fetchPreview } from "../scripts/fetchPreview";
 // each project's own Open Graph tags provide its card's title, description and image
 const projects = await Promise.all(
   [
-    {
-      url: "https://drakkenheim-beyond.vercel.app/",
-      name: "drakkenheim beyond",
-    },
-    { url: "https://spell-overview.vercel.app/", name: "spell-overview" },
+    { url: "https://spell-overview.justkevin.dev/", name: "spell-overview" },
   ].map(async ({ url, name }) => ({ url, name, ...(await fetchPreview(url)) })),
 );
 const firstImage = projects.findIndex((project) => project.image);

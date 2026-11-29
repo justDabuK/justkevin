@@ -9,7 +9,7 @@ export default defineConfig({
   site: "https://justkevin.dev",
   image: {
     // portfolio cards load the projects' Open Graph images at build time
-    domains: ["drakkenheim-beyond.vercel.app", "spell-overview.vercel.app"],
+    domains: ["spell-overview.justkevin.dev"],
   },
   markdown: {
     shikiConfig: {
