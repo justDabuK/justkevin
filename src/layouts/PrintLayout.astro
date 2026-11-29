@@ -156,6 +156,18 @@ const { title } = Astro.props;
     text-wrap: pretty;
   }
 
+  /* short text: even line lengths instead of a lone last word */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  figcaption,
+  blockquote {
+    text-wrap: balance;
+  }
+
   html,
   body {
     font-family: "Inclusive Sans", sans-serif;

@@ -185,6 +185,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     text-wrap: pretty;
   }
 
+  /* short text: even line lengths instead of a lone last word */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  figcaption,
+  blockquote {
+    text-wrap: balance;
+  }
+
   html,
   body {
     font-family: "Inclusive Sans", sans-serif;
@@ -233,6 +245,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     max-width: 100%;
     height: auto;
     object-fit: contain;
+    box-shadow: 0 var(--size-4) var(--size-16) var(--crust);
   }
 
   p {

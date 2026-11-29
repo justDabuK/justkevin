@@ -19,5 +19,21 @@ const { frontmatter } = Astro.props;
   image={frontmatter.image}
   date={frontmatter.date}
 >
-  <slot />
+  <article>
+    <slot />
+  </article>
 </BaseLayout>
+
+<style>
+  /* ~80 characters per line in Inclusive Sans, centered on wide screens */
+  article {
+    max-width: 60ch;
+    margin-inline: auto;
+  }
+
+  /* markdown images (rendered as <p><img></p>): center narrow/portrait ones */
+  article > :global(p > img) {
+    display: block;
+    margin-inline: auto;
+  }
+</style>
