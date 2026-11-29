@@ -2,15 +2,18 @@
 import BaseLayout from "@layouts/BaseLayout.astro";
 import Card from "@components/Card.astro";
 import CardGrid from "@components/CardGrid.astro";
-import { fetchPreview } from "../scripts/fetchPreview";
+import spellOverviewImage from "@assets/portfolio/spell-overview.png";
 
-// each project's own Open Graph tags provide its card's title, description and image
-const projects = await Promise.all(
-  [
-    { url: "https://spell-overview.justkevin.dev/", name: "spell-overview" },
-  ].map(async ({ url, name }) => ({ url, name, ...(await fetchPreview(url)) })),
-);
-const firstImage = projects.findIndex((project) => project.image);
+// copied from each project's Open Graph tags: spell-overview is behind basic auth, so the build can't fetch them
+const projects = [
+  {
+    url: "https://spell-overview.justkevin.dev/",
+    title: "Spell Overview",
+    description:
+      "Printable D&D 5e spell cards for each of Kevin's characters, in Catppuccin light and dark.",
+    image: spellOverviewImage,
+  },
+];
 ---
 
 <BaseLayout title="portfolio">
@@ -20,12 +23,12 @@ const firstImage = projects.findIndex((project) => project.image);
       projects.map((project, i) => (
         <Card
           href={project.url}
-          title={project.title ?? project.name}
+          title={project.title}
           image={project.image}
           description={project.description}
-          eager={i === firstImage}
+          eager={i === 0}
         >
-          {project.image && project.description}
+          {project.description}
         </Card>
       ))
     }
