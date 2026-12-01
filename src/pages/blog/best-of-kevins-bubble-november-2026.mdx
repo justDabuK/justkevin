@@ -2,13 +2,17 @@
 layout: "@layouts/DefaultLayout.astro"
 title: "Best of Kevin's bubble - November 2026"
 date: "2026-11-01"
-description: "TODO"
-image: "@assets/best-of-kevins-bubble/kill-6-billion-demons.jpeg"
+description: "Next to reading interesting stuff I also had the chance to improve the website"
+image: "@assets/best-of-kevins-bubble/website-books-hover-light-dark.png"
 ---
 
 import BookReviews from "@components/BookReviews.astro";
 
 # Best of Kevin's bubble - November 2026
+
+Hello there and welcome to yet another episode of _Kevins Bubble_ 😄.
+
+While I did find some interesting stuff to read and look at, I also started using claude for my private projects more and more. I am still a bit in a pickle when it comes to this, but so far I like that my private projects are at least going forward, which I guess is at least not a bad thing. Anyways, enjoy this month's bubble report 😌
 
 ## Links
 
@@ -40,6 +44,7 @@ Some extras, I find the effect the author has in the header and in the picture a
 
 [Advent of Code](https://adventofcode.com/) is just around the corner 🎅
 If you'd like to take part in this year's very serious and ultra competitive coding challenge and want to see how your fellow humans are doing then feel free to join my [private leaderboard](https://adventofcode.com/2026/leaderboard/private) by using this code :
+
 `445805-c1ecc57c`
 
 See you on the other side 😌
@@ -64,7 +69,8 @@ Before it was just a simple unordered list, now both have cards with images and 
 
 ### Theme change animation
 
-This will probably not encountered by anyone as the default value is "system" and therefore the site will probably be in the setting that users already prefer, but I still wanted to have it, ever since I saw it on a different page 😄
+This will probably not be encountered by anyone as the default value is "system" and therefore the site will probably be in the setting that users already prefer, but I still wanted to have it, ever since I saw it on a different page 😄
+
 ![to light animation](@assets/best-of-kevins-bubble/website-theme-to-light.gif)
 
 ![to dark animation](@assets/best-of-kevins-bubble/website-theme-to-dark.gif)
@@ -75,10 +81,49 @@ The navigation bar got quite big over time (as I added links to all accounts I c
 
 ![portrait menu](@assets/best-of-kevins-bubble/website-menu-open-close.gif)
 
-### Website improvements
+### Pi-radio
+
+I also worked on a radio that works like an alarm and also controls LEDs that make light that mimic the sunrise in order to help me wake up. I unfortunately keep forgetting recording it or making a photo, so I won't go into details now and see if I can manage to give it its own entry OR write about it in December 😅
+
+### Self-hosting
+
+It finally happened. I had the plan to abandon vercel since their CEO like many did something I oppose (It's so long ago, I don't even remember what it was, but I know I didn't like it). After some back and forth with a friend of mine on self-hosting I finally took some time last weekend and did the necessary step
+
+- MyFritz!- URL setup
+- [caddy](https://caddyserver.com/) for serving the static pages and as reverse-proxy
+  - (also gets the certificate for HTTPS automagically, always thought that's the hardest part 😬)
+- I even setup some basic authentication so pages that contain the DnD content of 3rd party creators whose books I own is only shared with friends and not with the world ☺️
+- made [Porkbun](https://porkbun.com/), my domain registry, point at my "MyFritz!"-Url
+- set up a script that checks every 5 minutes if there are new commits on the main branches of my websites and if so, pull, build and update the directory caddy serves
+
+And that's it, then it just worked 😅 So when you look at this page, know that it is served to you by a humble Raspberry Pi in my living room 😌
+
+## Art
+
+Let's see if this category holds, but I have at least 2 things I'd like to share here 😌
+
+### DJing
+
+A few months ago a friend of mine gave a DJ workshop and our company and since then I had a lot of fun with it 😌 I even DJed at 2 partys already, both in the [KULT Tanzschule](https://www.kult-tanzschule.de/) (one of them was the annual Halloween party that I also organize 😅), independent of that, super fun.
+
+I of course didn't make sure that anyone makes photos or videos, so you will just need to imagine me having fun standing at the DJ desk dancing around and putting down some nice songs 😎
+
+### Perspective drawing
+
+I started learning more about perspective drawing and what better way to practice then trying to draw something for your D&D group 😄 Let's hope this is finished by the time it becomes necessary 😅
+
+![castle dread current progress](@assets/best-of-kevins-bubble/castle-of-dread-progress-1.png)
 
 ## Books
+
+I did start reading the Eberron books this month while also finally starting the Kill 6 billion demons web comic. And damn, I just love both, but have a look for yourself.
 
 <BookReviews start="2026-10-31" end="2026-11-31" />
 
 ---
+
+I hope you enjoyed reading and clicking through the links.
+
+See you next time,
+
+Kevin
