@@ -241,7 +241,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     max-width: 100%;
   }
 
-  img {
+  img,
+  video {
     max-width: 100%;
     height: auto;
     object-fit: contain;
@@ -254,6 +255,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 
   pre,
   img,
+  video,
   iframe {
     border-radius: var(--size-8);
   }
